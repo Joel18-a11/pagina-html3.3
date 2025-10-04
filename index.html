@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        td {
+            border: 1px solid #b1afaf;
+            padding: 10px;
+            vertical-align: top;
+        }
+        .header-cell {
+            text-align: center;
+            font-weight: bold;
+            background-color: #2c1c75; 
+            color: white;
+            padding: 15px;
+        }
+        .facebook-title {
+            font-size: 4em; /* Título más grande */
+        }
+        .link-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .link-list li {
+            margin-bottom: 8px;
+        }
+        .link-list a {
+            color: #0c20d3;
+            text-decoration: none;
+        }
+        .link-list a:hover {
+            text-decoration: underline;
+        }
+        .content-area h2 {
+            margin-top: 0;
+            color: #4013bb;
+        }
+        .image-gallery {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .image-gallery img {
+            max-width: 150px;
+            height: auto;
+            display: inline-block;
+            margin: 0 5px 10px;
+            border: 2px solid #000000;
+            border-radius: 5px;
+        }
+        .footer-info {
+            font-style: italic;
+            text-align: center;
+            background-color: #f7f7f7;
+            padding: 15px;
+        }
+        .basic-list {
+            margin-top: 15px;
+            padding-left: 20px;
+            color: #333;
+        }
+        .basic-list li {
+            margin-bottom: 8px;
+            padding-left: 5px;
+        }
+        .links-cell {
+            background-color: #f0f8ff; 
+        }
+        .content-cell {
+            background-color: #fffaf0; 
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <td class="header-cell">
+                <img src="Oracle-Logo.png" width="300px" height="200px" alt="Logo de Oracle">
+            </td>
+            <td class="header-cell">
+                <span class="facebook-title">ORACLE CORPORATION</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="links-cell">
+                <p><strong>LINKS TEXTUALES DE LOS SITIOS</strong></p>
+                <ul class="link-list">
+                    <li><a href="https://www.oracle.com/mx/">Sitio Oficial de Oracle México</a></li>
+                    <li><a href="https://www.oracle.com/mx/corporate/">Información Corporativa de Oracle</a></li>
+                    <li><a href="https://www.oracle.com/mx/corporate/executives/larry-ellison/">Biografía de Larry Ellison</a></li>
+                </ul>
+                
+                <!-- Lista con estilo básico añadida debajo de los links -->
+                <div class="basic-list">
+                    <p><strong>Productos destacados de Oracle:</strong></p>
+                    <ul>
+                        <li>Oracle Database</li>
+                        <li>Java Platform</li>
+                        <li>Oracle Cloud</li>
+                        <li>MySQL</li>
+                        <li>NetSuite</li>
+                    </ul>
+                </div>
+            </td>
+            <td class="content-cell content-area">
+                <h2>INFORMACIÓN SOBRE LARRY ELLISON</h2>
+                <p>Lawrence Joseph "Larry" Ellison es un magnate empresarial, 
+                inversionista y filántropo estadounidense, 
+                ampliamente reconocido por ser el cofundador, director ejecutivo (CEO) y 
+                director de tecnología (CTO) de Oracle Corporation, 
+                una de las compañías de tecnología de la información 
+                y software empresarial más grandes e influyentes del mundo. 
+                Es una figura emblemática de la industria tecnológica, conocida por su visión audaz, 
+                su competencia feroz, su estilo de vida extravagante 
+                y su historia personal que ejemplifica el "sueño americano".</p>
+                
+                <div class="image-gallery">
+                    <p><strong>IMÁGENES RELACIONADAS</strong></p>
+                    <a href="https://www.oracle.com/mx/"><img src="imagen1.png" alt="Página oficial de Oracle"></a>
+                    <a href="https://www.oracle.com/mx/corporate/"><img src="imagen2.jpeg" alt="Información corporativa"></a>
+                    <a href="https://www.oracle.com/mx/corporate/executives/larry-ellison/"><img src="imagen3.jpeg" alt="Larry Ellison"></a>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="footer-info">
+                <ul>
+                    <li><strong>INFORMACIÓN DEL ALUMNO</strong></li>
+                    <li>NOMBRE: JOEL EDUARDO HERNANDEZ ALEMAN</li>
+                    <li>CARRERA: INGENIERIA EN SISTEMAS COMPUTACIONALES (ISC)</li>
+                    <li>SEMESTRE: 5</li>
+                    <li>N.CONTROL: 23690172</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
